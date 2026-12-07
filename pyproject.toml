@@ -1,0 +1,19 @@
+[project]
+name = "agent-guardrails"
+version = "0.1.0"
+description = "Guardrails and least agency for AI agents: seven demos, each with a failing-before and passing-after test."
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["demos"]
+addopts = "--import-mode=importlib"
+
+[tool.uv]
+package = false
